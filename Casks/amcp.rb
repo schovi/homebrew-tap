@@ -1,6 +1,6 @@
 cask "amcp" do
-  version "0.2.0"
-  sha256 "336bc077a49cc3660705dd229746d559004c557db7b302ea4c4bb5bf4e29baff"
+  version "0.2.1"
+  sha256 "7b0e350963b18c8d42ce524194706b4bd258f66992e81f6c557e8014a1e7ffe3"
 
   url "https://github.com/schovi/amcp/releases/download/v#{version}/AMCP-#{version}.zip"
   name "AMCP"
