@@ -5,21 +5,21 @@
 class Shelli < Formula
   desc "Persistent interactive shell sessions via PTY"
   homepage "https://github.com/schovi/shelli"
-  version "1.3.0"
+  version "1.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/schovi/shelli/releases/download/v1.3.0/shelli_1.3.0_darwin_amd64.tar.gz"
-      sha256 "3b10d0cea2245576b14e4f92660c4311cc56b36329f275b1517addc9f9d00ee1"
+      url "https://github.com/schovi/shelli/releases/download/v1.4.0/shelli_1.4.0_darwin_amd64.tar.gz"
+      sha256 "d11f27a99c17b2a9bb1b83a21d842c6b21264969bacae8ccc06bae035fa8c895"
 
       define_method(:install) do
         bin.install "shelli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/schovi/shelli/releases/download/v1.3.0/shelli_1.3.0_darwin_arm64.tar.gz"
-      sha256 "4979371c468be9cd47820fd5c481fba4d7d0d78e26f3096845681522420f29bf"
+      url "https://github.com/schovi/shelli/releases/download/v1.4.0/shelli_1.4.0_darwin_arm64.tar.gz"
+      sha256 "50c495403741e6e51402cb99ef076d0c9f7fd8be65d2e0896169960bf6cf277d"
 
       define_method(:install) do
         bin.install "shelli"
@@ -29,15 +29,15 @@ class Shelli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/schovi/shelli/releases/download/v1.3.0/shelli_1.3.0_linux_amd64.tar.gz"
-      sha256 "0d25e090da116dce48acadc8b0a5d1459d51f7fa5355a6a68b3d87abcf3bd7d8"
+      url "https://github.com/schovi/shelli/releases/download/v1.4.0/shelli_1.4.0_linux_amd64.tar.gz"
+      sha256 "128514fc3bebb41344ffaf94ca031f3bd0fcf44ed2d9e4dc4f83435e9ba1c86a"
       define_method(:install) do
         bin.install "shelli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/schovi/shelli/releases/download/v1.3.0/shelli_1.3.0_linux_arm64.tar.gz"
-      sha256 "2fbcf078f0c180722504f22ad1d6113570c5b47c4e5f2f2f7878c1ce58b499a8"
+      url "https://github.com/schovi/shelli/releases/download/v1.4.0/shelli_1.4.0_linux_arm64.tar.gz"
+      sha256 "f409556ea0d291f6c82a166f1e0b912f879955521d592ebc42662c5a02d91aa2"
       define_method(:install) do
         bin.install "shelli"
       end
